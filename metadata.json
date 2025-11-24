@@ -1,0 +1,5 @@
+{
+  "name": "Furniture ERP System",
+  "description": "A modern, AI-powered Furniture ERP System featuring CSV data import, real-time visualization, and intelligent data analysis using the Gemini API.",
+  "requestFramePermissions": []
+}
